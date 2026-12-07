@@ -1,0 +1,34 @@
+# 本地归档产物（测试/运行时）
+archive/
+_t/
+_probe_out/
+**/archive-log.csv
+
+# 真实配置含本机路径，不进版本库
+archive.config.json
+
+# 本地运维手记（含本机操作细节），不进公开仓
+PUSH.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 密钥与本机凭据（绝不允许出现）
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+*.token

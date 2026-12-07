@@ -1,0 +1,21 @@
+{
+  "_说明": "复制为 archive.config.json 后修改。root 是归档根目录，目标路径必须落在它之内。",
+  "root": "D:/Archive",
+  "default_bucket": "inbox",
+  "buckets": {
+    "work": {
+      "dir": "工作",
+      "wechat_dir": "微信传输"
+    },
+    "personal": {
+      "dir": "个人",
+      "wechat_dir": "微信传输"
+    },
+    "project": {
+      "dir": "项目"
+    },
+    "inbox": {
+      "dir": "未分类"
+    }
+  }
+}
